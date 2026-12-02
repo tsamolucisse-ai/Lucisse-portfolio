@@ -1,0 +1,793 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Alex Morgan – Multidisciplinary Creative specializing in Web Development, Graphic Design, Motion Graphics, and Digital Marketing." />
+  <title>TSAMO LUCISSE | Creative Portfolio</title>
+
+  <!-- Google Fonts: Inter + Space Grotesk -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===================== PRELOADER ===================== -->
+  <div id="preloader" aria-hidden="true">
+    <div class="preloader-inner">
+      <div class="preloader-logo">TL</div>
+      <div class="preloader-bar"><span></span></div>
+    </div>
+  </div>
+
+  <!-- ===================== FLOATING WHATSAPP BUTTON ===================== -->
+  <a href="https://wa.me/1234567890?text=Hi%20Alex!%20I%20visited%20your%20portfolio%20and%20I'd%20love%20to%20work%20with%20you."
+     class="whatsapp-float"
+     target="_blank"
+     rel="noopener noreferrer"
+     aria-label="Chat on WhatsApp">
+    <span class="whatsapp-pulse"></span>
+    <i class="fab fa-whatsapp"></i>
+    <span class="whatsapp-tooltip">Chat on WhatsApp</span>
+  </a>
+
+  <!-- ===================== NAVIGATION ===================== -->
+  <header id="navbar" role="banner">
+    <nav class="nav-container" aria-label="Main navigation">
+
+      <!-- Logo -->
+      <a href="#home" class="nav-logo" aria-label="Alex Morgan Home">
+        <span class="logo-bracket">&lt;</span>TL<span class="logo-bracket">/&gt;</span>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <ul class="nav-links" role="list">
+        <li><a href="#home"      class="nav-link active" data-section="home">Home</a></li>
+        <li><a href="#about"     class="nav-link"        data-section="about">About</a></li>
+        <li><a href="#skills"    class="nav-link"        data-section="skills">Skills</a></li>
+        <li><a href="#portfolio" class="nav-link"        data-section="portfolio">Portfolio</a></li>
+        <li><a href="#contact"   class="nav-link"        data-section="contact">Contact</a></li>
+      </ul>
+
+      <!-- Right Controls -->
+      <div class="nav-controls">
+        <!-- Theme Toggle -->
+        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle light/dark mode">
+          <i class="fas fa-sun  icon-sun"></i>
+          <i class="fas fa-moon icon-moon"></i>
+          <span class="toggle-track"></span>
+        </button>
+
+        <!-- Download CV -->
+        <a href="#" class="btn btn-cv" download aria-label="Download CV">
+          <i class="fas fa-download"></i>
+          <span>Download CV</span>
+        </a>
+
+        <!-- Hamburger -->
+        <button id="hamburger" class="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="mobile-menu" aria-hidden="true">
+      <ul role="list">
+        <li><a href="#home"      class="mobile-link">Home</a></li>
+        <li><a href="#about"     class="mobile-link">About</a></li>
+        <li><a href="#skills"    class="mobile-link">Skills</a></li>
+        <li><a href="#portfolio" class="mobile-link">Portfolio</a></li>
+        <li><a href="#contact"   class="mobile-link">Contact</a></li>
+      </ul>
+      <a href="#" class="btn btn-cv mobile-cv" download>
+        <i class="fas fa-download"></i> Download CV
+      </a>
+    </div>
+  </header>
+
+  <!-- ===================== MAIN CONTENT ===================== -->
+  <main id="main-content">
+
+    <!-- ===== HERO SECTION ===== -->
+    <section id="home" class="hero-section" aria-label="Hero">
+
+      <!-- Animated background canvas -->
+      <canvas id="hero-canvas" aria-hidden="true"></canvas>
+
+      <!-- Floating geometric shapes -->
+      <div class="hero-shapes" aria-hidden="true">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+      </div>
+
+      <div class="hero-content">
+
+        <!-- Left Column: Text -->
+        <div class="hero-text reveal-left">
+          <span class="hero-badge">
+            <span class="badge-dot"></span>
+            Available for Freelance
+          </span>
+          <h1 class="hero-title">
+            Hi, I'm <span class="text-gradient">TSAMO LUCISSE</span>
+          </h1>
+          <div class="hero-typed-wrapper">
+            <span class="typed-prefix">I'm a </span>
+            <span id="typed-text" class="typed-text" aria-live="polite"></span>
+            <span class="typed-cursor" aria-hidden="true">|</span>
+          </div>
+          <p class="hero-description">
+            I craft digital experiences that blend aesthetics with functionality — turning bold ideas into beautiful, high-converting realities.
+          </p>
+          <div class="hero-cta-group">
+            <a href="#portfolio" class="btn btn-primary">
+              View My Work <i class="fas fa-arrow-right"></i>
+            </a>
+            <a href="#contact" class="btn btn-outline">
+              Let's Talk <i class="fas fa-paper-plane"></i>
+            </a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-item">
+              <span class="stat-number" data-target="10">0</span><span>+</span>
+              <span class="stat-label">Projects Done</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-number" data-target="5">0</span><span>+</span>
+              <span class="stat-label">Happy Clients</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-number" data-target="1">0</span><span>+</span>
+              <span class="stat-label">Years Exp.</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Photo -->
+        <div class="hero-photo-wrapper reveal-right">
+          <div class="photo-blob-container">
+            <!-- Animated blob behind photo -->
+            <div class="blob-bg" aria-hidden="true"></div>
+            <!-- Orbiting ring -->
+            <div class="orbit-ring" aria-hidden="true">
+              <div class="orbit-dot"></div>
+            </div>
+            <!-- Photo frame -->
+            <div class="photo-frame" id="tilt-card">
+              <div class="photo-inner">
+                <!-- Profile image placeholder -->
+                <div class="profile-photo-placeholder" aria-label="Profile photo placeholder">
+                  <i class="fas fa-user-tie placeholder-icon"></i>
+                  <!-- <span class="placeholder-text">Your Photo Here</span> -->
+                   <img src="IMAGE/sunshine.jpg"alt="">
+                  <!-- Replace the div above with: <img src="your-photo.jpg" alt="Alex Morgan" /> -->
+                </div>
+                <!-- Decorative overlay -->
+                <div class="photo-overlay-decoration" aria-hidden="true"></div>
+              </div>
+            </div>
+            <!-- Floating skill badges -->
+            <div class="floating-badge badge-tl" aria-hidden="true">
+              <i class="fas fa-code"></i> Web Development
+            </div>
+            <div class="floating-badge badge-br" aria-hidden="true">
+              <i class="fas fa-palette"></i> Graphic
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Scroll indicator -->
+      <div class="scroll-indicator" aria-hidden="true">
+        <span>Scroll Down</span>
+        <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT SECTION ===== -->
+    <section id="about" class="about-section section-padding" aria-label="About Me">
+      <div class="container">
+
+        <div class="section-header reveal-up">
+          <span class="section-tag">Who I Am</span>
+          <h2 class="section-title">About <span class="text-gradient">Me</span></h2>
+          <p class="section-subtitle">Passionate with reading. Love music. Love games .</p>
+        </div>
+
+        <div class="about-grid">
+          <!-- About Image Side -->
+          <div class="about-image-side reveal-left">
+            <div class="about-image-container">
+              <div class="about-image-bg" aria-hidden="true"></div>
+              <div class="about-photo-placeholder" aria-label="About section photo">
+                <i class="fas fa-user-circle"></i>
+                <img src="IMAGE/38295.jpg" alt="">
+              </div>
+              <!-- Experience badge -->
+              <div class="about-badge" aria-label="1 year experience">
+                <span class="about-badge-number">1+</span>
+                <span class="about-badge-text">Years of<br>Experience</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- About Text Side -->
+          <div class="about-text-side reveal-right">
+            <h3 class="about-heading">
+              Crafting Digital Experiences That <span class="text-gradient">Make an Impact</span>
+            </h3>
+            <p class="about-description">
+              I'm TSAMO LUCISSE, a level 200 SWE student at PHIBMAT university.I love playing games and listening to music,also reading.I'm currently doing my internship at TT SET GLOBAL COMPANY, here we are been taught on how to create website using HTML and CSS programming language.i want to learn more about coding and graphics though its a part i've not really touch and know nothing about
+
+            </p>
+            <p class="about-description">
+              i hope i'm going to learn and understand more about programming languages before the end of this internship
+              
+            </p>
+
+            <!-- Info Grid -->
+            <div class="about-info-grid">
+              <div class="info-item">
+                <span class="info-label"><i class="fas fa-map-marker-alt"></i> Location</span>
+                <span class="info-value">Bonaberi Douala</span>
+              </div>
+              <div class="info-item">
+                <span class="info-label"><i class="fas fa-envelope"></i> Email</span>
+                <span class="info-value">tsamolucisse@gmail.com</span>
+              </div>
+              <div class="info-item">
+                <span class="info-label"><i class="fas fa-graduation-cap"></i> certification</span>
+                <span class="info-value">A-level</span>
+              </div>
+              <div class="info-item">
+                <span class="info-label"><i class="fas fa-briefcase"></i> phone number</span>
+                <span class="info-value">683141148</span>
+              </div>
+            </div>
+
+            <!-- Social Links -->
+            <div class="about-socials">
+              <a href="#" class="social-link" aria-label="GitHub"><i class="fab fa-github"></i></a>
+              <a href="#" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+              <a href="#" class="social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+              <a href="#" class="social-link" aria-label="Dribbble"><i class="fab fa-dribbble"></i></a>
+              <a href="#" class="social-link" aria-label="Behance"><i class="fab fa-behance"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SKILLS SECTION ===== -->
+    <section id="skills" class="skills-section section-padding" aria-label="Skills and Services">
+      <div class="container">
+
+        <div class="section-header reveal-up">
+          <span class="section-tag">What I Do</span>
+          <h2 class="section-title">Skills & <span class="text-gradient">Services</span></h2>
+          <p class="section-subtitle">A versatile toolkit built for the modern digital landscape.</p>
+        </div>
+
+        <!-- Service Cards -->
+        <div class="services-grid">
+
+          <!-- Card 1: Web Development -->
+          <article class="service-card reveal-up" style="--delay: 0.1s" aria-label="Web Development service">
+            <div class="card-glow" aria-hidden="true"></div>
+            <div class="card-icon-wrapper" style="--card-color: var(--accent-blue)">
+              <i class="fas fa-code" aria-hidden="true"></i>
+            </div>
+            <h3 class="card-title">Web Development</h3>
+            <p class="card-description">
+              Building performant, scalable, and accessible web experiences using modern technologies. From React SPAs to full-stack Node.js applications.
+            </p>
+            <ul class="card-tech-list" aria-label="Technologies used">
+              <li>HTML5 / CSS3</li>
+              <li>JavaScript / React</li>
+              <li>Node.js / APIs</li>
+            </ul>
+            <!-- Skill bar -->
+            <div class="skill-bar-container">
+              <div class="skill-bar-track">
+                <div class="skill-bar-fill" data-width="95" style="--bar-color: var(--accent-blue)"></div>
+              </div>
+              <span class="skill-bar-label">95% Proficiency</span>
+            </div>
+            <div class="card-arrow" aria-hidden="true">
+              <i class="fas fa-arrow-right"></i>
+            </div>
+          </article>
+
+          <!-- Card 2: Graphic Design -->
+          <article class="service-card reveal-up" style="--delay: 0.2s" aria-label="Graphic Design service">
+            <div class="card-glow" aria-hidden="true"></div>
+            <div class="card-icon-wrapper" style="--card-color: var(--accent-purple)">
+              <i class="fas fa-palette" aria-hidden="true"></i>
+            </div>
+            <h3 class="card-title">Graphic Design</h3>
+            <p class="card-description">
+              Creating visually compelling brand identities, marketing materials, and digital assets that communicate your story with power and clarity.
+            </p>
+            <ul class="card-tech-list" aria-label="Tools used">
+              <li>Adobe Illustrator</li>
+              <li>Photoshop / InDesign</li>
+              <li>Figma / Sketch</li>
+            </ul>
+            <div class="skill-bar-container">
+              <div class="skill-bar-track">
+                <div class="skill-bar-fill" data-width="90" style="--bar-color: var(--accent-purple)"></div>
+              </div>
+              <span class="skill-bar-label">90% Proficiency</span>
+            </div>
+            <div class="card-arrow" aria-hidden="true">
+              <i class="fas fa-arrow-right"></i>
+            </div>
+          </article>
+
+          <!-- Card 3: Motion Graphics -->
+          <article class="service-card reveal-up" style="--delay: 0.3s" aria-label="Motion Graphics service">
+            <div class="card-glow" aria-hidden="true"></div>
+            <div class="card-icon-wrapper" style="--card-color: var(--accent-green)">
+              <i class="fas fa-film" aria-hidden="true"></i>
+            </div>
+            <h3 class="card-title">Motion Graphics</h3>
+            <p class="card-description">
+              Bringing stories to life through dynamic animations, explainer videos, and cinematic visual effects that captivate audiences.
+            </p>
+            <ul class="card-tech-list" aria-label="Tools used">
+              <li>After Effects</li>
+              <li>Cinema 4D / Blender</li>
+              <li>Premiere Pro</li>
+            </ul>
+            <div class="skill-bar-container">
+              <div class="skill-bar-track">
+                <div class="skill-bar-fill" data-width="85" style="--bar-color: var(--accent-green)"></div>
+              </div>
+              <span class="skill-bar-label">85% Proficiency</span>
+            </div>
+            <div class="card-arrow" aria-hidden="true">
+              <i class="fas fa-arrow-right"></i>
+            </div>
+          </article>
+
+          <!-- Card 4: Digital Marketing -->
+          <article class="service-card reveal-up" style="--delay: 0.4s" aria-label="Digital Marketing service">
+            <div class="card-glow" aria-hidden="true"></div>
+            <div class="card-icon-wrapper" style="--card-color: var(--accent-orange)">
+              <i class="fas fa-chart-line" aria-hidden="true"></i>
+            </div>
+            <h3 class="card-title">Digital Marketing</h3>
+            <p class="card-description">
+              Data-driven strategies that grow brands online — from SEO and social media campaigns to paid advertising and conversion optimization.
+            </p>
+            <ul class="card-tech-list" aria-label="Tools used">
+              <li>SEO / SEM / PPC</li>
+              <li>Google Analytics</li>
+              <li>Social Media Ads</li>
+            </ul>
+            <div class="skill-bar-container">
+              <div class="skill-bar-track">
+                <div class="skill-bar-fill" data-width="88" style="--bar-color: var(--accent-orange)"></div>
+              </div>
+              <span class="skill-bar-label">88% Proficiency</span>
+            </div>
+            <div class="card-arrow" aria-hidden="true">
+              <i class="fas fa-arrow-right"></i>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- Tools & Technologies strip -->
+        <div class="tech-strip reveal-up">
+          <h3 class="tech-strip-title">Tools & Technologies</h3>
+          <div class="tech-marquee" aria-label="Tools marquee">
+            <div class="marquee-track">
+              <span class="tech-tag"><i class="fab fa-html5"></i> HTML5</span>
+              <span class="tech-tag"><i class="fab fa-css3-alt"></i> CSS3</span>
+              <span class="tech-tag"><i class="fab fa-js"></i> JavaScript</span>
+              <span class="tech-tag"><i class="fab fa-react"></i> React</span>
+              <span class="tech-tag"><i class="fab fa-node-js"></i> Node.js</span>
+              <span class="tech-tag"><i class="fab fa-figma"></i> Figma</span>
+              <span class="tech-tag"><i class="fab fa-adobe"></i> Adobe CC</span>
+              <span class="tech-tag"><i class="fab fa-python"></i> Python</span>
+              <span class="tech-tag"><i class="fab fa-wordpress"></i> WordPress</span>
+              <span class="tech-tag"><i class="fab fa-git-alt"></i> Git</span>
+              <!-- Duplicate for infinite loop -->
+              <span class="tech-tag"><i class="fab fa-html5"></i> HTML5</span>
+              <span class="tech-tag"><i class="fab fa-css3-alt"></i> CSS3</span>
+              <span class="tech-tag"><i class="fab fa-js"></i> JavaScript</span>
+              <span class="tech-tag"><i class="fab fa-react"></i> React</span>
+              <span class="tech-tag"><i class="fab fa-node-js"></i> Node.js</span>
+              <span class="tech-tag"><i class="fab fa-figma"></i> Figma</span>
+              <span class="tech-tag"><i class="fab fa-adobe"></i> Adobe CC</span>
+              <span class="tech-tag"><i class="fab fa-python"></i> Python</span>
+              <span class="tech-tag"><i class="fab fa-wordpress"></i> WordPress</span>
+              <span class="tech-tag"><i class="fab fa-git-alt"></i> Git</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===== PORTFOLIO SECTION ===== -->
+    <section id="portfolio" class="portfolio-section section-padding" aria-label="Portfolio">
+      <div class="container">
+
+        <div class="section-header reveal-up">
+          <span class="section-tag">My Work</span>
+          <h2 class="section-title">Featured <span class="text-gradient">Projects</span></h2>
+          <p class="section-subtitle">A curated selection of projects that showcase my craft.</p>
+        </div>
+
+        <!-- Filter Buttons -->
+        <div class="filter-bar reveal-up" role="group" aria-label="Portfolio filter">
+          <button class="filter-btn active" data-filter="all">All Work</button>
+          <button class="filter-btn" data-filter="web">Web</button>
+          <button class="filter-btn" data-filter="design">Design</button>
+          <button class="filter-btn" data-filter="motion">Motion</button>
+          <button class="filter-btn" data-filter="marketing">Marketing</button>
+        </div>
+
+        <!-- Portfolio Grid -->
+        <div class="portfolio-grid" id="portfolio-grid" aria-live="polite">
+
+          <!-- Project 1 -->
+          <article class="portfolio-card reveal-up" data-category="web" style="--delay: 0.1s">
+            <div class="portfolio-img-wrapper">
+              <div class="portfolio-img-placeholder" style="--ph-color: #0ea5e9" aria-label="E-commerce Dashboard project">
+                <i class="fas fa-shopping-cart"></i>
+                <img src="Motion _ Brand sport shoes _ Adobe After Effect.jpeg" alt="">
+              </div>
+              <div class="portfolio-overlay">
+                <span class="portfolio-category-tag">Web Development</span>
+                <h3 class="portfolio-title">E-Commerce Dashboard</h3>
+                <p class="portfolio-desc">A full-stack e-commerce admin panel with real-time analytics, inventory management, and payment integration.</p>
+                <div class="portfolio-links">
+                  <a href="#" class="portfolio-link-btn" aria-label="View E-Commerce Dashboard live">
+                    <i class="fas fa-external-link-alt"></i> Live Demo
+                  </a>
+                  <a href="#" class="portfolio-link-btn portfolio-link-ghost" aria-label="View E-Commerce Dashboard source code">
+                    <i class="fab fa-github"></i> Source
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="portfolio-card reveal-up" data-category="design" style="--delay: 0.2s">
+            <div class="portfolio-img-wrapper">
+              <div class="portfolio-img-placeholder" style="--ph-color: #a855f7" aria-label="Brand Identity project">
+                <i class="fas fa-layer-group"></i>
+              </div>
+              <div class="portfolio-overlay">
+                <span class="portfolio-category-tag">Graphic Design</span>
+                <h3 class="portfolio-title">Luxe Brand Identity</h3>
+                <p class="portfolio-desc">Complete brand identity system for a luxury fashion label including logo, typography, color palette, and brand guidelines.</p>
+                <div class="portfolio-links">
+                  <a href="#" class="portfolio-link-btn" aria-label="View Luxe Brand Identity project">
+                    <i class="fas fa-external-link-alt"></i> View Case
+                  </a>
+                  <a href="#" class="portfolio-link-btn portfolio-link-ghost" aria-label="View Luxe Brand Identity on Behance">
+                    <i class="fab fa-behance"></i> Behance
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="portfolio-card reveal-up" data-category="motion" style="--delay: 0.3s">
+            <div class="portfolio-img-wrapper">
+              <div class="portfolio-img-placeholder" style="--ph-color: #10b981" aria-label="Motion Reel project">
+                <i class="fas fa-play-circle"></i>
+              </div>
+              <div class="portfolio-overlay">
+                <span class="portfolio-category-tag">Motion Graphics</span>
+                <h3 class="portfolio-title">Product Launch Reel</h3>
+                <p class="portfolio-desc">High-energy 90-second motion graphics video for a tech product launch. Featured at CES 2024.</p>
+                <div class="portfolio-links">
+                  <a href="#" class="portfolio-link-btn" aria-label="Watch Product Launch Reel">
+                    <i class="fas fa-play"></i> Watch Video
+                  </a>
+                  <a href="#" class="portfolio-link-btn portfolio-link-ghost" aria-label="View on Vimeo">
+                    <i class="fab fa-vimeo"></i> Vimeo
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="portfolio-card reveal-up" data-category="marketing" style="--delay: 0.4s">
+            <div class="portfolio-img-wrapper">
+              <div class="portfolio-img-placeholder" style="--ph-color: #f97316" aria-label="Marketing Campaign project">
+                <i class="fas fa-bullhorn"></i>
+              </div>
+              <div class="portfolio-overlay">
+                <span class="portfolio-category-tag">Digital Marketing</span>
+                <h3 class="portfolio-title">Growth Campaign</h3>
+                <p class="portfolio-desc">Multi-channel digital marketing campaign that achieved 340% ROI and grew organic traffic by 215% in 6 months.</p>
+                <div class="portfolio-links">
+                  <a href="#" class="portfolio-link-btn" aria-label="View Growth Campaign case study">
+                    <i class="fas fa-chart-bar"></i> Case Study
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 5 -->
+          <article class="portfolio-card reveal-up" data-category="web" style="--delay: 0.5s">
+            <div class="portfolio-img-wrapper">
+              <div class="portfolio-img-placeholder" style="--ph-color: #3b82f6" aria-label="SaaS App project">
+                <i class="fas fa-rocket"></i>
+              </div>
+              <div class="portfolio-overlay">
+                <span class="portfolio-category-tag">Web Development</span>
+                <h3 class="portfolio-title">SaaS Analytics App</h3>
+                <p class="portfolio-desc">React-based SaaS platform with real-time data visualization, user authentication, and Stripe subscription billing.</p>
+                <div class="portfolio-links">
+                  <a href="#" class="portfolio-link-btn" aria-label="View SaaS Analytics App live">
+                    <i class="fas fa-external-link-alt"></i> Live Demo
+                  </a>
+                  <a href="#" class="portfolio-link-btn portfolio-link-ghost" aria-label="View SaaS Analytics source">
+                    <i class="fab fa-github"></i> Source
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 6 -->
+          <article class="portfolio-card reveal-up" data-category="design" style="--delay: 0.6s">
+            <div class="portfolio-img-wrapper">
+              <div class="portfolio-img-placeholder" style="--ph-color: #ec4899" aria-label="UI Kit project">
+                <i class="fas fa-mobile-alt"></i>
+              </div>
+              <div class="portfolio-overlay">
+                <span class="portfolio-category-tag">Graphic Design</span>
+                <h3 class="portfolio-title">Mobile UI Design System</h3>
+                <p class="portfolio-desc">A comprehensive Figma UI kit with 200+ components, dark/light variants, and full design token documentation.</p>
+                <div class="portfolio-links">
+                  <a href="#" class="portfolio-link-btn" aria-label="View Mobile UI Design System on Figma">
+                    <i class="fab fa-figma"></i> Figma File
+                  </a>
+                  <a href="#" class="portfolio-link-btn portfolio-link-ghost" aria-label="View Mobile UI on Dribbble">
+                    <i class="fab fa-dribbble"></i> Dribbble
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- View More Button -->
+        <div class="portfolio-cta reveal-up">
+          <a href="#contact" class="btn btn-primary">
+            Start a Project <i class="fas fa-arrow-right"></i>
+          </a>
+          <a href="#" class="btn btn-outline">
+            View All Work <i class="fas fa-external-link-alt"></i>
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===== CONTACT SECTION ===== -->
+    <section id="contact" class="contact-section section-padding" aria-label="Contact">
+      <div class="container">
+
+        <div class="section-header reveal-up">
+          <span class="section-tag">Get In Touch</span>
+          <h2 class="section-title">Let's <span class="text-gradient">Collaborate</span></h2>
+          <p class="section-subtitle">Have a project in mind? Let's build something extraordinary together.</p>
+        </div>
+
+        <div class="contact-grid">
+
+          <!-- Contact Info Side -->
+          <div class="contact-info-side reveal-left">
+            <div class="contact-info-card">
+              <h3 class="contact-info-heading">Ready to start?</h3>
+              <p class="contact-info-text">Whether you need a stunning website, a bold brand identity, a captivating animation, or a winning marketing strategy — I'm here to help you achieve it.</p>
+
+              <div class="contact-details">
+                <a href="mailto:alex@morgan.dev" class="contact-detail-item">
+                  <div class="contact-icon-wrap"><i class="fas fa-envelope"></i></div>
+                  <div>
+                    <span class="contact-detail-label">Email</span>
+                    <span class="contact-detail-value">tsamolucisse@gmail.com</span>
+                  </div>
+                </a>
+                <a href="tel:+11234567890" class="contact-detail-item">
+                  <div class="contact-icon-wrap"><i class="fas fa-phone"></i></div>
+                  <div>
+                    <span class="contact-detail-label">Phone</span>
+                    <span class="contact-detail-value">+(237)683141148</span>
+                  </div>
+                </a>
+                <div class="contact-detail-item">
+                  <div class="contact-icon-wrap"><i class="fas fa-map-marker-alt"></i></div>
+                  <div>
+                    <span class="contact-detail-label">Location</span>
+                    <span class="contact-detail-value">Bonaberi-Douala</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- WhatsApp CTA in contact section -->
+              <a href="https://wa.me/1234567890?text=Hi%20Alex!%20I%20visited%20your%20portfolio%20and%20I'd%20love%20to%20work%20with%20you."
+                 class="whatsapp-cta-btn"
+                 target="_blank"
+                 rel="noopener noreferrer"
+                 aria-label="Chat on WhatsApp">
+                <i class="fab fa-whatsapp"></i>
+                <span>Chat on WhatsApp</span>
+                <div class="whatsapp-cta-pulse" aria-hidden="true"></div>
+              </a>
+
+              <!-- Social links -->
+              <div class="contact-socials">
+                <a href="#" class="social-link" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="#" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#" class="social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                <a href="#" class="social-link" aria-label="Dribbble"><i class="fab fa-dribbble"></i></a>
+                <a href="#" class="social-link" aria-label="Behance"><i class="fab fa-behance"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Form Side -->
+          <div class="contact-form-side reveal-right">
+            <form id="contact-form" class="contact-form" novalidate aria-label="Contact form">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="name" class="form-label">Full Name <span aria-hidden="true">*</span></label>
+                  <div class="input-wrapper">
+                    <i class="fas fa-user input-icon"></i>
+                    <input type="text" id="name" name="name" class="form-input" placeholder="John Doe" required autocomplete="name" />
+                  </div>
+                  <span class="form-error" id="name-error" role="alert"></span>
+                </div>
+                <div class="form-group">
+                  <label for="email" class="form-label">Email Address <span aria-hidden="true">*</span></label>
+                  <div class="input-wrapper">
+                    <i class="fas fa-envelope input-icon"></i>
+                    <input type="email" id="email" name="email" class="form-input" placeholder="john@example.com" required autocomplete="email" />
+                  </div>
+                  <span class="form-error" id="email-error" role="alert"></span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="subject" class="form-label">Subject <span aria-hidden="true">*</span></label>
+                <div class="input-wrapper">
+                  <i class="fas fa-tag input-icon"></i>
+                  <select id="subject" name="subject" class="form-input form-select" required>
+                    <option value="">Select a service...</option>
+                    <option value="web">Web Development</option>
+                    <option value="design">Graphic Design</option>
+                    <option value="motion">Motion Graphics</option>
+                    <option value="marketing">Digital Marketing</option>
+                    <option value="other">Other</option>
+                  </select>
+                </div>
+                <span class="form-error" id="subject-error" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="message" class="form-label">Message <span aria-hidden="true">*</span></label>
+                <div class="input-wrapper">
+                  <i class="fas fa-comment-alt input-icon input-icon-textarea"></i>
+                  <textarea id="message" name="message" class="form-input form-textarea" rows="5" placeholder="Tell me about your project..." required></textarea>
+                </div>
+                <span class="form-error" id="message-error" role="alert"></span>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-full" id="submit-btn">
+                <span class="btn-text">Send Message <i class="fas fa-paper-plane"></i></span>
+                <span class="btn-loading" aria-hidden="true"><i class="fas fa-spinner fa-spin"></i> Sending...</span>
+              </button>
+
+              <!-- Success message -->
+              <div id="form-success" class="form-success" role="alert" aria-live="polite" hidden>
+                <i class="fas fa-check-circle"></i>
+                <strong>Message Sent!</strong> Thank you, I'll get back to you within 24 hours.
+              </div>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+
+        <!-- Brand -->
+        <div class="footer-brand">
+          <a href="#home" class="footer-logo" aria-label="Alex Morgan Home">
+            <span class="logo-bracket">&lt;</span>AM<span class="logo-bracket">/&gt;</span>
+          </a>
+          <p class="footer-tagline">Crafting digital excellence,<br>one pixel at a time.</p>
+          <div class="footer-socials">
+            <a href="#" class="social-link" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="#" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" class="social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="social-link" aria-label="Dribbble"><i class="fab fa-dribbble"></i></a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-links-col">
+          <h4 class="footer-col-title">Quick Links</h4>
+          <ul role="list">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Services -->
+        <div class="footer-links-col">
+          <h4 class="footer-col-title">Services</h4>
+          <ul role="list">
+            <li><a href="#skills">Web Development</a></li>
+            <li><a href="#skills">Graphic Design</a></li>
+            <li><a href="#skills">Motion Graphics</a></li>
+            <li><a href="#skills">Digital Marketing</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="footer-links-col">
+          <h4 class="footer-col-title">Contact</h4>
+          <ul role="list">
+            <li><a href="mailto:alex@morgan.dev"><i class="fas fa-envelope"></i> alex@morgan.dev</a></li>
+            <li><a href="tel:+11234567890"><i class="fas fa-phone"></i> +1 (234) 567-890</a></li>
+            <li><span><i class="fas fa-map-marker-alt"></i> New York, USA</span></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="footer-bottom">
+        <p>&copy; <span id="year"></span> Alex Morgan. All rights reserved.</p>
+        <p>Designed &amp; Built with <i class="fas fa-heart" style="color:var(--accent-blue)"></i> by Alex Morgan</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================== BACK TO TOP ===================== -->
+  <button id="back-to-top" class="back-to-top" aria-label="Back to top" hidden>
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <!-- Main Script -->
+  <script src="script.js"></script>
+</body>
+</html>
